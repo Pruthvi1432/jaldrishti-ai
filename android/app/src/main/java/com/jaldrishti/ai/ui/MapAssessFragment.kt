@@ -41,12 +41,14 @@ class MapAssessFragment : Fragment() {
     private var latestReportId: String? = null
     private var latestReportNo: String? = null
 
+    private val esriBaseUrl = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/"
+
     private val esriSatSource = object : OnlineTileSourceBase(
         "EsriWorldImagery", 0, 19, 256, ".jpg",
-        arrayOf("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/")
+        arrayOf(esriBaseUrl)
     ) {
         override fun getTileURLString(pMapTileIndex: Long): String {
-            return baseUrl + MapTileIndex.getZoom(pMapTileIndex) + "/" +
+            return esriBaseUrl + MapTileIndex.getZoom(pMapTileIndex) + "/" +
                 MapTileIndex.getY(pMapTileIndex) + "/" + MapTileIndex.getX(pMapTileIndex)
         }
     }
