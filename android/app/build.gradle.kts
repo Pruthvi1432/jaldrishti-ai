@@ -14,8 +14,8 @@ android {
         versionCode = 1
         versionName = "1.0.0"
 
-        // 10.0.2.2 reaches localhost:8000 from Android Emulator. Replace with HTTPS domain in release.
-        buildConfigField("String", "BASE_URL", "\"http://10.0.2.2:8000/\"")
+        // Points to your laptop's IPv4 (10.0.2.73:8000) on the same local network. Replace with HTTPS domain for mobile data.
+        buildConfigField("String", "BASE_URL", "\"http://10.0.2.73:8000/\"")
     }
 
     buildTypes {
