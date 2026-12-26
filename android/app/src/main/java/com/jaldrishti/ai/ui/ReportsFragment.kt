@@ -68,10 +68,10 @@ class ReportsFragment : Fragment() {
             VH(ItemAssessmentReportBinding.inflate(LayoutInflater.from(parent.context), parent, false))
         override fun getItemCount(): Int = items.size
         override fun onBindViewHolder(holder: VH, position: Int) {
-            val it = items[position]
-            holder.b.tvItemTitle.text = "${it.propertyName} (${it.villageName})"
-            holder.b.tvItemDetails.text = "${it.potentialClass} | ${it.confidenceLevel} | ${it.createdAt.take(10)}"
-            holder.b.btnItemDownload.setOnClickListener { onDownload(it) }
+            val item = items[position]
+            holder.b.tvItemTitle.text = "${item.propertyName} (${item.villageName})"
+            holder.b.tvItemDetails.text = "${item.potentialClass} | ${item.confidenceLevel} | ${item.createdAt.take(10)}"
+            holder.b.btnItemDownload.setOnClickListener { onDownload(item) }
         }
     }
 }
