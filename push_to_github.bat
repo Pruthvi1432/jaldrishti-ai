@@ -3,7 +3,7 @@ setlocal
 cd /d "%~dp0"
 
 echo ==============================================================
-echo  JalDrishti AI - Automatic Git Install & GitHub Upload Helper
+echo  JalDrishti AI - Automatic Git Install and GitHub Upload Helper
 echo ==============================================================
 echo.
 echo BEFORE CONTINUING:
@@ -37,7 +37,7 @@ git config user.email "pruthviware82@gmail.com"
 git add .
 git commit -m "Initial JalDrishti AI app"
 if %errorlevel% neq 0 (
-    echo [INFO] Commit returned non-zero (maybe already committed). Checking branch...
+    echo [INFO] Commit skipped or already committed. Checking branch...
 )
 git branch -M main
 
