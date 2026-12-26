@@ -1,0 +1,3 @@
+-keep class com.jaldrishti.ai.data.** { *; }
+-dontwarn retrofit2.**
+-keepattributes Signature,InnerClasses,EnclosingMethod

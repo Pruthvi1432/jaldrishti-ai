@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">JalDrishti AI</string>
+    <string name="owner_credit">Developed by Pruthviraj Ramesh Ware</string>
+    <string name="disclaimer_banner">Scientific Notice: Satellites cannot directly detect underground water. Assessments are preliminary and require field VES/ERT testing before drilling.</string>
+</resources>

@@ -1,0 +1,33 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: jaldrishti_postgis
+    environment:
+      POSTGRES_USER: jaldrishti
+      POSTGRES_PASSWORD: jaldrishti_pass
+      POSTGRES_DB: jaldrishti_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+
+  backend:
+    build:
+      context: ./backend
+    container_name: jaldrishti_api
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://jaldrishti:jaldrishti_pass@postgis:5432/jaldrishti_db
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgis
+    volumes:
+      - ./data:/app/data
+      - ./gis:/app/gis
+      - ./ml:/app/ml
+      - ./admin-web:/app/admin-web
+
+volumes:
+  pgdata:

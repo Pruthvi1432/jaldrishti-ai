@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Professional Hydrogeological &amp; VES Field Survey"
+            android:textColor="@color/primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Packages: Detailed GIS + Review (₹799) or On-Site VES Geophysical Survey (₹5,999)"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etSurveyDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Preferred Date (YYYY-MM-DD)"
+            android:text="2027-01-15" />
+
+        <EditText
+            android:id="@+id/etSurveyNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Property landmark / Notes for Geologist" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCreateOrder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Create Razorpay Order (₹5,999 Field VES Survey)" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBookSurvey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Submit Field Survey Booking Request" />
+
+        <TextView
+            android:id="@+id/tvSurveyStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
